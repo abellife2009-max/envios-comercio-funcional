@@ -1,0 +1,38 @@
+[
+  {
+    "id": "P07",
+    "ciudad": "Salinas",
+    "promesa": "2026-12-15",
+    "entrega": null
+  },
+  {
+    "id": "P08",
+    "ciudad": "La Libertad",
+    "promesa": "2026-12-16",
+    "entrega": "2026-12-18"
+  },
+  {
+    "id": "P09",
+    "ciudad": "Santa Elena",
+    "promesa": "2026-12-18",
+    "entrega": "2026-12-18"
+  },
+  {
+    "id": "P10",
+    "ciudad": "Salinas",
+    "promesa": "2026-12-17",
+    "entrega": null
+  },
+  {
+    "id": "P11",
+    "ciudad": "La Libertad",
+    "promesa": "2026-12-20",
+    "entrega": null
+  },
+  {
+    "id": "P12",
+    "ciudad": "Santa Elena",
+    "promesa": "2026-12-18",
+    "entrega": "2026-12-17"
+  }
+]
