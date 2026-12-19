@@ -1,0 +1,1 @@
+Cada lote contiene una sola observación por pedido. Las fechas corresponden a diciembre de 2026. Se considera vencido un pedido abierto si el corte supera la fecha prometida. Una entrega tardía cerrada solo afecta al informe histórico.
